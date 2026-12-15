@@ -1,0 +1,2823 @@
+[
+  {
+    "code": "en",
+    "lang": "English",
+    "script": "Latin",
+    "text": "I love you",
+    "classification": "Living"
+  },
+  {
+    "code": "hi",
+    "lang": "Hindi",
+    "script": "Devanagari",
+    "text": "मैं तुमसे प्यार करता हूँ",
+    "classification": "Living"
+  },
+  {
+    "code": "bn",
+    "lang": "Bengali",
+    "script": "Bengali",
+    "text": "আমি তোমাকে ভালোবাসি",
+    "classification": "Living"
+  },
+  {
+    "code": "es",
+    "lang": "Spanish",
+    "script": "Latin",
+    "text": "Te amo",
+    "classification": "Living"
+  },
+  {
+    "code": "fr",
+    "lang": "French",
+    "script": "Latin",
+    "text": "Je t'aime",
+    "classification": "Living"
+  },
+  {
+    "code": "cmn",
+    "lang": "Mandarin Chinese",
+    "script": "Han (CJK)",
+    "text": "我愛你",
+    "classification": "Living"
+  },
+  {
+    "code": "ar",
+    "lang": "Arabic",
+    "script": "Arabic",
+    "text": "أُحِبُّكَ",
+    "classification": "Living"
+  },
+  {
+    "code": "ru",
+    "lang": "Russian",
+    "script": "Cyrillic",
+    "text": "я тебя люблю",
+    "classification": "Living"
+  },
+  {
+    "code": "tr",
+    "lang": "Turkish",
+    "script": "Latin",
+    "text": "Seni seviyorum",
+    "classification": "Living"
+  },
+  {
+    "code": "de",
+    "lang": "German",
+    "script": "Latin",
+    "text": "Ich liebe dich",
+    "classification": "Living"
+  },
+  {
+    "code": "el",
+    "lang": "Greek",
+    "script": "Greek",
+    "text": "Σ' αγαπώ",
+    "classification": "Living"
+  },
+  {
+    "code": "nl",
+    "lang": "Dutch",
+    "script": "Latin",
+    "text": "ik hou van jou",
+    "classification": "Living"
+  },
+  {
+    "code": "id",
+    "lang": "Indonesian",
+    "script": "Latin",
+    "text": "Aku cinta kamu",
+    "classification": "Living"
+  },
+  {
+    "code": "pt",
+    "lang": "Portuguese",
+    "script": "Latin",
+    "text": "Eu te amo",
+    "classification": "Living"
+  },
+  {
+    "code": "ja",
+    "lang": "Japanese",
+    "script": "Japanese (Kanji/Kana)",
+    "text": "愛してる",
+    "classification": "Living"
+  },
+  {
+    "code": "ko",
+    "lang": "Korean",
+    "script": "Hangul",
+    "text": "사랑해요",
+    "classification": "Living"
+  },
+  {
+    "code": "it",
+    "lang": "Italian",
+    "script": "Latin",
+    "text": "Ti amo",
+    "classification": "Living"
+  },
+  {
+    "code": "fa",
+    "lang": "Persian",
+    "script": "Arabic",
+    "text": "دوستت دارم",
+    "classification": "Living"
+  },
+  {
+    "code": "ta",
+    "lang": "Tamil",
+    "script": "Tamil",
+    "text": "நான் உன்னைக் காதலிக்கிறேன்",
+    "classification": "Living"
+  },
+  {
+    "code": "te",
+    "lang": "Telugu",
+    "script": "Telugu",
+    "text": "నేను నిన్ను ప్రేమిస్తున్నాను",
+    "classification": "Living"
+  },
+  {
+    "code": "sw",
+    "lang": "Swahili",
+    "script": "Latin",
+    "text": "Nakupenda",
+    "classification": "Living"
+  },
+  {
+    "code": "ur",
+    "lang": "Urdu",
+    "script": "Arabic",
+    "text": "مُجھے تُم سے پْیار ہَے",
+    "classification": "Living"
+  },
+  {
+    "code": "vi",
+    "lang": "Vietnamese",
+    "script": "Latin",
+    "text": "Anh yêu em",
+    "classification": "Living"
+  },
+  {
+    "code": "pl",
+    "lang": "Polish",
+    "script": "Latin",
+    "text": "kocham cię",
+    "classification": "Living"
+  },
+  {
+    "code": "uk",
+    "lang": "Ukrainian",
+    "script": "Cyrillic",
+    "text": "я тебе́ коха́ю",
+    "classification": "Living"
+  },
+  {
+    "code": "grc",
+    "lang": "Ancient Greek",
+    "script": "Greek",
+    "text": "σὲ φιλῶ",
+    "classification": "Ancient"
+  },
+  {
+    "code": "sa",
+    "lang": "Sanskrit",
+    "script": "Devanagari",
+    "text": "त्वयि स्निह्यामि",
+    "classification": "Ancient"
+  },
+  {
+    "code": "egy",
+    "lang": "Ancient Egyptian",
+    "script": "Egyptian Hieroglyphs",
+    "text": "𓌻𓂋𓀁𓀀𓍿𓈖",
+    "classification": "Ancient"
+  },
+  {
+    "code": "ang",
+    "lang": "Old English",
+    "script": "Latin",
+    "text": "iċ lufiġe þē",
+    "classification": "Historical"
+  },
+  {
+    "code": "non",
+    "lang": "Old Norse",
+    "script": "Latin",
+    "text": "Ann ek þér.",
+    "classification": "Historical"
+  },
+  {
+    "code": "ach",
+    "lang": "Acholi",
+    "script": "Latin",
+    "text": "amari",
+    "classification": "Living"
+  },
+  {
+    "code": "ada",
+    "lang": "Adangme",
+    "script": "Latin",
+    "text": "i suɔ mo",
+    "classification": "Living"
+  },
+  {
+    "code": "afh",
+    "lang": "Afrihili",
+    "script": "Latin",
+    "text": "Misopa wu.",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "af",
+    "lang": "Afrikaans",
+    "script": "Latin",
+    "text": "ek het jou lief",
+    "classification": "Living"
+  },
+  {
+    "code": "ak",
+    "lang": "Akan",
+    "script": "Latin",
+    "text": "mo dow",
+    "classification": "Living"
+  },
+  {
+    "code": "btz",
+    "lang": "Alas-Kluet Batak",
+    "script": "Latin",
+    "text": "holong do rohangku tu ho",
+    "classification": "Regional"
+  },
+  {
+    "code": "sq",
+    "lang": "Albanian",
+    "script": "Latin",
+    "text": "të dua",
+    "classification": "Living"
+  },
+  {
+    "code": "gsw",
+    "lang": "Alemannic",
+    "script": "Latin",
+    "text": "ha di gärn",
+    "classification": "Regional"
+  },
+  {
+    "code": "gsw",
+    "lang": "Alemannic German",
+    "script": "Latin",
+    "text": "ich lieb dich",
+    "classification": "Regional"
+  },
+  {
+    "code": "arq",
+    "lang": "Algerian Arabic",
+    "script": "Arabic",
+    "text": "نحبّك.",
+    "classification": "Living"
+  },
+  {
+    "code": "gsw-fr",
+    "lang": "Alsatian",
+    "script": "Latin",
+    "text": "ich hoab dich leb",
+    "classification": "Regional"
+  },
+  {
+    "code": "ems",
+    "lang": "Alutiiq",
+    "script": "Latin",
+    "text": "qunukamken",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "am",
+    "lang": "Amharic",
+    "script": "Ethiopic",
+    "text": "እወድሻለሁ",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "akb",
+    "lang": "Angkola Batak",
+    "script": "Latin",
+    "text": "holong do rohangku tu ho",
+    "classification": "Regional"
+  },
+  {
+    "code": "gcf",
+    "lang": "Antillean Creole",
+    "script": "Latin",
+    "text": "men ainmainw",
+    "classification": "Living"
+  },
+  {
+    "code": "an",
+    "lang": "Aragonese",
+    "script": "Latin",
+    "text": "te quiero",
+    "classification": "Regional"
+  },
+  {
+    "code": "arc",
+    "lang": "Aramaic",
+    "script": "Syriac",
+    "text": "ܟܠܐܢܐ ܡܝܪ",
+    "classification": "Living"
+  },
+  {
+    "code": "arp",
+    "lang": "Arapaho",
+    "script": "Latin",
+    "text": "biixoo3e3en",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "hy",
+    "lang": "Armenian",
+    "script": "Armenian",
+    "text": "ես քեզ սիրում եմ",
+    "classification": "Living"
+  },
+  {
+    "code": "frp",
+    "lang": "Arpitan",
+    "script": "Latin",
+    "text": "je t’âmo",
+    "classification": "Living"
+  },
+  {
+    "code": "as",
+    "lang": "Assamese",
+    "script": "Bengali",
+    "text": "মই তোমাক ভাল পাওঁ",
+    "classification": "Living"
+  },
+  {
+    "code": "ast",
+    "lang": "Asturian",
+    "script": "Latin",
+    "text": "te quiero",
+    "classification": "Regional"
+  },
+  {
+    "code": "awa",
+    "lang": "Awadhi",
+    "script": "Devanagari",
+    "text": "मइँ तोहसे पिरेम करत हउँ",
+    "classification": "Regional"
+  },
+  {
+    "code": "ay",
+    "lang": "Aymara",
+    "script": "Latin",
+    "text": "mûnsmawa",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "az",
+    "lang": "Azerbaijani",
+    "script": "Latin",
+    "text": "səni sevirəm",
+    "classification": "Living"
+  },
+  {
+    "code": "ksf",
+    "lang": "Bafia",
+    "script": "Latin",
+    "text": "me nkessi wô",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "bal",
+    "lang": "Baluchi",
+    "script": "Latin",
+    "text": "tu mana doost biyeh",
+    "classification": "Living"
+  },
+  {
+    "code": "bm",
+    "lang": "Bambara",
+    "script": "Latin",
+    "text": "né bi fè",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "bn",
+    "lang": "Bangla",
+    "script": "Bengali",
+    "text": "আমি তোমাকে ভালবাসি",
+    "classification": "Living"
+  },
+  {
+    "code": "bfa",
+    "lang": "Bari",
+    "script": "Latin",
+    "text": "man nyanyar do",
+    "classification": "Living"
+  },
+  {
+    "code": "bas",
+    "lang": "Basaa",
+    "script": "Latin",
+    "text": "mè ngwess wè",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ba",
+    "lang": "Bashkir",
+    "script": "Cyrillic",
+    "text": "мин һине яратам",
+    "classification": "Regional"
+  },
+  {
+    "code": "eu",
+    "lang": "Basque",
+    "script": "Latin",
+    "text": "maite haut",
+    "classification": "Regional"
+  },
+  {
+    "code": "bar",
+    "lang": "Bavarian",
+    "script": "Latin",
+    "text": "i mog di narrisch gern",
+    "classification": "Regional"
+  },
+  {
+    "code": "be",
+    "lang": "Belarusian",
+    "script": "Cyrillic",
+    "text": "я цябе́ каха́ю",
+    "classification": "Living"
+  },
+  {
+    "code": "bem",
+    "lang": "Bemba",
+    "script": "Latin",
+    "text": "nalikutemwa",
+    "classification": "Living"
+  },
+  {
+    "code": "bho",
+    "lang": "Bhojpuri",
+    "script": "Devanagari",
+    "text": "हमके तोहसे लगाव हो गइल बा",
+    "classification": "Living"
+  },
+  {
+    "code": "bs",
+    "lang": "Bosnian",
+    "script": "Cyrillic",
+    "text": "волим те",
+    "classification": "Living"
+  },
+  {
+    "code": "br",
+    "lang": "Breton",
+    "script": "Latin",
+    "text": "me da gar",
+    "classification": "Regional"
+  },
+  {
+    "code": "bg",
+    "lang": "Bulgarian",
+    "script": "Cyrillic",
+    "text": "оби́чам те",
+    "classification": "Living"
+  },
+  {
+    "code": "bum",
+    "lang": "Bulu (Cameroon)",
+    "script": "Latin",
+    "text": "ma nye'e wo",
+    "classification": "Living"
+  },
+  {
+    "code": "bourguignon",
+    "lang": "Burgundian",
+    "script": "Latin",
+    "text": "je t’aime",
+    "classification": "Regional"
+  },
+  {
+    "code": "my",
+    "lang": "Burmese",
+    "script": "Myanmar",
+    "text": "ခင်ဗျားချစ်တယ်",
+    "classification": "Living"
+  },
+  {
+    "code": "bua",
+    "lang": "Buryat",
+    "script": "Cyrillic",
+    "text": "би шамдаа дуратайб",
+    "classification": "Regional"
+  },
+  {
+    "code": "rmq",
+    "lang": "Caló",
+    "script": "Latin",
+    "text": "te camelo",
+    "classification": "Living"
+  },
+  {
+    "code": "yue",
+    "lang": "Cantonese",
+    "script": "Han (CJK)",
+    "text": "我愛你",
+    "classification": "Regional"
+  },
+  {
+    "code": "ca",
+    "lang": "Catalan",
+    "script": "Latin",
+    "text": "t'estimo",
+    "classification": "Regional"
+  },
+  {
+    "code": "ceb",
+    "lang": "Cebuano",
+    "script": "Latin",
+    "text": "gihigugma ko ikaw",
+    "classification": "Regional"
+  },
+  {
+    "code": "bcl",
+    "lang": "Central Bikol",
+    "script": "Latin",
+    "text": "padaba taka",
+    "classification": "Regional"
+  },
+  {
+    "code": "dtp",
+    "lang": "Central Dusun",
+    "script": "Latin",
+    "text": "Muhang oku dika.",
+    "classification": "Living"
+  },
+  {
+    "code": "ckb",
+    "lang": "Central Kurdish",
+    "script": "Arabic",
+    "text": "من حەزم لێتە‌",
+    "classification": "Regional"
+  },
+  {
+    "code": "cmo",
+    "lang": "Central Mnong",
+    "script": "Khmer",
+    "text": "នោកើញអ៝ស។",
+    "classification": "Living"
+  },
+  {
+    "code": "ccp",
+    "lang": "Chakma",
+    "script": "Chakma",
+    "text": "𑄟𑄪𑄭 𑄖𑄧𑄬𑄢 𑄇𑄮𑄌𑄴 𑄛𑄋𑄴",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "cha",
+    "lang": "Chamorro",
+    "script": "Latin",
+    "text": "Hu guiaya hao.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "cbk",
+    "lang": "Chavacano",
+    "script": "Latin",
+    "text": "Ta amá yo contigo.",
+    "classification": "Living"
+  },
+  {
+    "code": "ce",
+    "lang": "Chechen",
+    "script": "Cyrillic",
+    "text": "суна хьо еза",
+    "classification": "Regional"
+  },
+  {
+    "code": "chr",
+    "lang": "Cherokee",
+    "script": "Cherokee",
+    "text": "ᎬᎨᏳᎯ",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "chy",
+    "lang": "Cheyenne",
+    "script": "Latin",
+    "text": "nemehotatse",
+    "classification": "Living"
+  },
+  {
+    "code": "ny",
+    "lang": "Chichewa",
+    "script": "Latin",
+    "text": "ndimakukonda",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "cic",
+    "lang": "Chickasaw",
+    "script": "Latin",
+    "text": "chiholloli",
+    "classification": "Living"
+  },
+  {
+    "code": "ctg",
+    "lang": "Chittagonian",
+    "script": "Bengali",
+    "text": "আঁই তুয়ানরে বেশি গোম লাগে",
+    "classification": "Living"
+  },
+  {
+    "code": "cho",
+    "lang": "Choctaw",
+    "script": "Latin",
+    "text": "Chi hullo li.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ckt",
+    "lang": "Chukchi",
+    "script": "Cyrillic",
+    "text": "гымнан гыт ы’ԓгу тыԓгыркынигыт",
+    "classification": "Living"
+  },
+  {
+    "code": "cu",
+    "lang": "Church Slavic",
+    "script": "Cyrillic",
+    "text": "азъ люблю тѧ",
+    "classification": "Living"
+  },
+  {
+    "code": "cv",
+    "lang": "Chuvash",
+    "script": "Cyrillic",
+    "text": "эпӗ сана юрататӑп",
+    "classification": "Regional"
+  },
+  {
+    "code": "cia",
+    "lang": "Cia-Cia",
+    "script": "Latin",
+    "text": "indau pe'elu iso'o",
+    "classification": "Living"
+  },
+  {
+    "code": "cop",
+    "lang": "Coptic",
+    "script": "Latin",
+    "text": "Ϯⲙⲉ ⲙ︦ⲙⲟⲕ",
+    "classification": "Living"
+  },
+  {
+    "code": "kw",
+    "lang": "Cornish",
+    "script": "Latin",
+    "text": "My a'th kar",
+    "classification": "Revived / Endangered"
+  },
+  {
+    "code": "co",
+    "lang": "Corsican",
+    "script": "Latin",
+    "text": "ti tengu cara",
+    "classification": "Regional"
+  },
+  {
+    "code": "crh",
+    "lang": "Crimean Tatar",
+    "script": "Latin",
+    "text": "men seni sevem",
+    "classification": "Regional"
+  },
+  {
+    "code": "hrv",
+    "lang": "Croatian",
+    "script": "Latin",
+    "text": "Volim te.",
+    "classification": "Living"
+  },
+  {
+    "code": "quz",
+    "lang": "Cusco Quechua",
+    "script": "Latin",
+    "text": "munakuyki",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "cs",
+    "lang": "Czech",
+    "script": "Latin",
+    "text": "miluji tě",
+    "classification": "Living"
+  },
+  {
+    "code": "btd",
+    "lang": "Dairi Batak",
+    "script": "Latin",
+    "text": "holong do rohangku tu ho",
+    "classification": "Regional"
+  },
+  {
+    "code": "da",
+    "lang": "Danish",
+    "script": "Latin",
+    "text": "jeg elsker dig",
+    "classification": "Living"
+  },
+  {
+    "code": "dv",
+    "lang": "Dhivehi",
+    "script": "Thaana",
+    "text": "ކަލާ ދެކެ ވރަހ ލޯބިވޭ",
+    "classification": "Living"
+  },
+  {
+    "code": "dlg",
+    "lang": "Dolgan",
+    "script": "Cyrillic",
+    "text": "мин энигин таптыыбын",
+    "classification": "Living"
+  },
+  {
+    "code": "dua",
+    "lang": "Duala",
+    "script": "Latin",
+    "text": "muléma",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "dng",
+    "lang": "Dungan",
+    "script": "Cyrillic",
+    "text": "вә нэ ни",
+    "classification": "Living"
+  },
+  {
+    "code": "nds-nl",
+    "lang": "Dutch Low Saxon",
+    "script": "Latin",
+    "text": "ik hol van die",
+    "classification": "Regional"
+  },
+  {
+    "code": "kzw",
+    "lang": "Dzubukuá",
+    "script": "Latin",
+    "text": "dzuka ado",
+    "classification": "Living"
+  },
+  {
+    "code": "kbd",
+    "lang": "East Circassian",
+    "script": "Cyrillic",
+    "text": "фӏыуэ узолъагъу",
+    "classification": "Living"
+  },
+  {
+    "code": "hye",
+    "lang": "Eastern Armenian",
+    "script": "Armenian",
+    "text": "ես քեզ սիրում եմ:",
+    "classification": "Living"
+  },
+  {
+    "code": "mhr",
+    "lang": "Eastern Mari",
+    "script": "Cyrillic",
+    "text": "мый тыйым йӧратем",
+    "classification": "Regional"
+  },
+  {
+    "code": "arz",
+    "lang": "Egyptian Arabic",
+    "script": "Arabic",
+    "text": "بحبك",
+    "classification": "Living"
+  },
+  {
+    "code": "myv",
+    "lang": "Erzya",
+    "script": "Cyrillic",
+    "text": "вечктян",
+    "classification": "Regional"
+  },
+  {
+    "code": "eo",
+    "lang": "Esperanto",
+    "script": "Latin",
+    "text": "mi amas vin",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "et",
+    "lang": "Estonian",
+    "script": "Latin",
+    "text": "mina armastan sind",
+    "classification": "Living"
+  },
+  {
+    "code": "ewo",
+    "lang": "ewo",
+    "script": "Latin",
+    "text": "ma ding wa",
+    "classification": "Living"
+  },
+  {
+    "code": "ewo",
+    "lang": "Ewondo",
+    "script": "Latin",
+    "text": "ma ding wa",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "fo",
+    "lang": "Faroese",
+    "script": "Latin",
+    "text": "eg elski teg",
+    "classification": "Living"
+  },
+  {
+    "code": "fi",
+    "lang": "Finnish",
+    "script": "Latin",
+    "text": "minä rakastan sinua",
+    "classification": "Living"
+  },
+  {
+    "code": "frp",
+    "lang": "Franco-Provençal",
+    "script": "Latin",
+    "text": "jo t'amo",
+    "classification": "Regional"
+  },
+  {
+    "code": "fry",
+    "lang": "Frisian",
+    "script": "Latin",
+    "text": "Ik hâld fan dy.",
+    "classification": "Regional"
+  },
+  {
+    "code": "fur",
+    "lang": "Friulian",
+    "script": "Latin",
+    "text": "o ti vuei ben",
+    "classification": "Regional"
+  },
+  {
+    "code": "ff",
+    "lang": "Fula",
+    "script": "Latin",
+    "text": "mbe de yid ma",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "gag",
+    "lang": "Gagauz",
+    "script": "Latin",
+    "text": "bän seni severim",
+    "classification": "Living"
+  },
+  {
+    "code": "gl",
+    "lang": "Galician",
+    "script": "Latin",
+    "text": "ámote",
+    "classification": "Regional"
+  },
+  {
+    "code": "gallo",
+    "lang": "Gallo",
+    "script": "Latin",
+    "text": "je t’eme",
+    "classification": "Regional"
+  },
+  {
+    "code": "ka",
+    "lang": "Georgian",
+    "script": "Georgian",
+    "text": "მე შენ მიყვარხარ",
+    "classification": "Living"
+  },
+  {
+    "code": "nds-de",
+    "lang": "German Low German",
+    "script": "Latin",
+    "text": "ik leev di",
+    "classification": "Regional"
+  },
+  {
+    "code": "aln",
+    "lang": "Gheg Albanian",
+    "script": "Latin",
+    "text": "T'due.",
+    "classification": "Living"
+  },
+  {
+    "code": "got",
+    "lang": "Gothic",
+    "script": "Gothic",
+    "text": "𐌹𐌺 𐍆𐍂𐌹𐌾𐍉 𐌸𐌿𐌺.",
+    "classification": "Extinct"
+  },
+  {
+    "code": "kl",
+    "lang": "Greenlandic",
+    "script": "Latin",
+    "text": "asavakkit",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "gos",
+    "lang": "Gronings",
+    "script": "Latin",
+    "text": "k Hol van die.",
+    "classification": "Living"
+  },
+  {
+    "code": "gcf",
+    "lang": "Guadeloupean Creole French",
+    "script": "Latin",
+    "text": "Mwen enmé'w !",
+    "classification": "Living"
+  },
+  {
+    "code": "grn",
+    "lang": "Guarani",
+    "script": "Latin",
+    "text": "Rohayhu.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "guj",
+    "lang": "Gujarati",
+    "script": "Gujarati",
+    "text": "હું તને પ્રેમ કરુ છુ.",
+    "classification": "Living"
+  },
+  {
+    "code": "afb",
+    "lang": "Gulf Arabic",
+    "script": "Arabic",
+    "text": "اَحِبِّكْ",
+    "classification": "Living"
+  },
+  {
+    "code": "pa",
+    "lang": "Gurmukhi",
+    "script": "Gurmukhi",
+    "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+    "classification": "Living"
+  },
+  {
+    "code": "ht",
+    "lang": "Haitian Creole",
+    "script": "Latin",
+    "text": "mwen renmen ou",
+    "classification": "Living"
+  },
+  {
+    "code": "hak",
+    "lang": "Hakka",
+    "script": "Han (CJK)",
+    "text": "𠊎愛你",
+    "classification": "Regional"
+  },
+  {
+    "code": "ha",
+    "lang": "Hausa",
+    "script": "Latin",
+    "text": "ina sonki",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "haw",
+    "lang": "Hawaiian",
+    "script": "Latin",
+    "text": "aloha wau iāʻoe",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "he",
+    "lang": "Hebrew",
+    "script": "Hebrew",
+    "text": "אֲנִי אוֹהֵב אוֹתָךְ",
+    "classification": "Living"
+  },
+  {
+    "code": "acw",
+    "lang": "Hijazi Arabic",
+    "script": "Arabic",
+    "text": "أحبك",
+    "classification": "Living"
+  },
+  {
+    "code": "hil",
+    "lang": "Hiligaynon",
+    "script": "Latin",
+    "text": "ginahigugma ko ikaw",
+    "classification": "Regional"
+  },
+  {
+    "code": "mww",
+    "lang": "Hmong Daw (White)",
+    "script": "Latin",
+    "text": "Kuv hlub koj.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "hoc",
+    "lang": "Ho",
+    "script": "Latin",
+    "text": "Amań sukua tana.",
+    "classification": "Living"
+  },
+  {
+    "code": "nan-hbl",
+    "lang": "Hokkien",
+    "script": "Han (CJK)",
+    "text": "我疼汝",
+    "classification": "Regional"
+  },
+  {
+    "code": "hop",
+    "lang": "hop",
+    "script": "Latin",
+    "text": "nu' umi unangwa'ta",
+    "classification": "Living"
+  },
+  {
+    "code": "hop",
+    "lang": "Hopi",
+    "script": "Latin",
+    "text": "nu’ umi unangwa’ta",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "hu",
+    "lang": "Hungarian",
+    "script": "Latin",
+    "text": "szeretlek",
+    "classification": "Living"
+  },
+  {
+    "code": "ibl",
+    "lang": "Ibaloi",
+    "script": "Latin",
+    "text": "pipiyam taka",
+    "classification": "Regional"
+  },
+  {
+    "code": "iba",
+    "lang": "Iban",
+    "script": "Latin",
+    "text": "Aku sayau ka nuan.",
+    "classification": "Living"
+  },
+  {
+    "code": "is",
+    "lang": "Icelandic",
+    "script": "Latin",
+    "text": "ég elska þig",
+    "classification": "Living"
+  },
+  {
+    "code": "io",
+    "lang": "Ido",
+    "script": "Latin",
+    "text": "me amoras tu",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "ig",
+    "lang": "Igbo",
+    "script": "Latin",
+    "text": "afulu m gi na anya",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ikx",
+    "lang": "Ik",
+    "script": "Latin",
+    "text": "tsamia bi",
+    "classification": "Living"
+  },
+  {
+    "code": "ilo",
+    "lang": "Ilocano",
+    "script": "Latin",
+    "text": "Ay-ayatenka.",
+    "classification": "Regional"
+  },
+  {
+    "code": "smn",
+    "lang": "Inari Sami",
+    "script": "Latin",
+    "text": "mun rähistâm tuu",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "izh",
+    "lang": "Ingrian",
+    "script": "Latin",
+    "text": "miä suvvaan sinnua",
+    "classification": "Living"
+  },
+  {
+    "code": "igs",
+    "lang": "Interglossa",
+    "script": "Latin",
+    "text": "Mi amo tu.",
+    "classification": "Living"
+  },
+  {
+    "code": "ia",
+    "lang": "Interlingua",
+    "script": "Latin",
+    "text": "io te ama",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "ile",
+    "lang": "Interlingue",
+    "script": "Latin",
+    "text": "Yo ama te.",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "isv",
+    "lang": "Interslavic",
+    "script": "Cyrillic",
+    "text": "Ја љубју тебе.",
+    "classification": "Living"
+  },
+  {
+    "code": "iu",
+    "lang": "Inuktitut",
+    "script": "Canadian Syllabics",
+    "text": "ᓇᒡᓕᒋᕙᒋᑦ",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "fa-ira",
+    "lang": "Iranian Persian",
+    "script": "Arabic",
+    "text": "عاشِقِتَم",
+    "classification": "Living"
+  },
+  {
+    "code": "ga",
+    "lang": "Irish",
+    "script": "Latin",
+    "text": "tá grá agam duit",
+    "classification": "Living"
+  },
+  {
+    "code": "tts",
+    "lang": "Isan",
+    "script": "Thai",
+    "text": "ข่อยฮักเจ้า",
+    "classification": "Living"
+  },
+  {
+    "code": "jam",
+    "lang": "Jamaican Creole",
+    "script": "Latin",
+    "text": "mi love yuh",
+    "classification": "Living"
+  },
+  {
+    "code": "jam",
+    "lang": "Jamaican Patois",
+    "script": "Latin",
+    "text": "Mi luv yuh!",
+    "classification": "Living"
+  },
+  {
+    "code": "jv",
+    "lang": "Javanese",
+    "script": "Latin",
+    "text": "kula tresna sampeyan",
+    "classification": "Regional"
+  },
+  {
+    "code": "kac",
+    "lang": "Jingpho",
+    "script": "Latin",
+    "text": "nang hpe ngai tsaw ra ai",
+    "classification": "Living"
+  },
+  {
+    "code": "kab",
+    "lang": "Kabyle",
+    "script": "Latin",
+    "text": "Hamlaγk",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ber",
+    "lang": "Kabyle (Berber)",
+    "script": "Latin",
+    "text": "Ḥemmleɣ-k.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "xal",
+    "lang": "Kalmyk",
+    "script": "Cyrillic",
+    "text": "би чамд дуртав",
+    "classification": "Regional"
+  },
+  {
+    "code": "kne",
+    "lang": "Kankanaey",
+    "script": "Latin",
+    "text": "laylaydek sik-a",
+    "classification": "Living"
+  },
+  {
+    "code": "kn",
+    "lang": "Kannada",
+    "script": "Kannada",
+    "text": "ನಾನು ನಿನ್ನನ್ನು ಪ್ರೀತಿಸುತ್ತೇನೆ",
+    "classification": "Living"
+  },
+  {
+    "code": "pam",
+    "lang": "Kapampangan",
+    "script": "Latin",
+    "text": "kaluguran daka",
+    "classification": "Regional"
+  },
+  {
+    "code": "krc",
+    "lang": "Karachay-Balkar",
+    "script": "Cyrillic",
+    "text": "мен сени сюеме",
+    "classification": "Living"
+  },
+  {
+    "code": "krl",
+    "lang": "Karelian",
+    "script": "Latin",
+    "text": "minä armastan sindai",
+    "classification": "Living"
+  },
+  {
+    "code": "btx",
+    "lang": "Karo Batak",
+    "script": "Latin",
+    "text": "keleng ateku kam",
+    "classification": "Regional"
+  },
+  {
+    "code": "ks",
+    "lang": "Kashmiri",
+    "script": "Arabic",
+    "text": "مےٚ چھِ چٲنؠ ماے",
+    "classification": "Living"
+  },
+  {
+    "code": "kk",
+    "lang": "Kazakh",
+    "script": "Cyrillic",
+    "text": "мен сені сүйемін",
+    "classification": "Living"
+  },
+  {
+    "code": "kjh",
+    "lang": "Khakas",
+    "script": "Cyrillic",
+    "text": "мин сағаа хынчам",
+    "classification": "Living"
+  },
+  {
+    "code": "kha",
+    "lang": "Khasi",
+    "script": "Latin",
+    "text": "Nga ieid iaphi.",
+    "classification": "Living"
+  },
+  {
+    "code": "km",
+    "lang": "Khmer",
+    "script": "Khmer",
+    "text": "បងស្រឡាញ់អូន",
+    "classification": "Living"
+  },
+  {
+    "code": "ki",
+    "lang": "Kikuyu",
+    "script": "Latin",
+    "text": "nĩngwendete",
+    "classification": "Living"
+  },
+  {
+    "code": "rw",
+    "lang": "Kinyarwanda",
+    "script": "Latin",
+    "text": "Ndagukunda",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "kzw",
+    "lang": "Kipeá",
+    "script": "Latin",
+    "text": "dzucá ẽdohó",
+    "classification": "Living"
+  },
+  {
+    "code": "run",
+    "lang": "Kirundi",
+    "script": "Latin",
+    "text": "Ndagukunda.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "kpv",
+    "lang": "Komi-Zyrian",
+    "script": "Cyrillic",
+    "text": "ме тэнӧ радейта",
+    "classification": "Regional"
+  },
+  {
+    "code": "kg",
+    "lang": "Kongo",
+    "script": "Latin",
+    "text": "mono ke zola nge",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "kpy",
+    "lang": "Koryak",
+    "script": "Cyrillic",
+    "text": "гымнан гыччи ылӈу тыкулӈыги",
+    "classification": "Living"
+  },
+  {
+    "code": "ses",
+    "lang": "Koyraboro Senni",
+    "script": "Latin",
+    "text": "ay ga baa ni",
+    "classification": "Living"
+  },
+  {
+    "code": "kpe",
+    "lang": "Kpelle",
+    "script": "Latin",
+    "text": "iwalikana",
+    "classification": "Living"
+  },
+  {
+    "code": "mcm",
+    "lang": "Kristang",
+    "script": "Latin",
+    "text": "Em t' amo'b",
+    "classification": "Living"
+  },
+  {
+    "code": "kum",
+    "lang": "Kumyk",
+    "script": "Cyrillic",
+    "text": "мен сени сюемен",
+    "classification": "Living"
+  },
+  {
+    "code": "ky",
+    "lang": "Kyrgyz",
+    "script": "Cyrillic",
+    "text": "мен сени сүйөм",
+    "classification": "Living"
+  },
+  {
+    "code": "ksh",
+    "lang": "Kölsch",
+    "script": "Latin",
+    "text": "Ich han Dich jään.",
+    "classification": "Living"
+  },
+  {
+    "code": "lld",
+    "lang": "Ladin",
+    "script": "Latin",
+    "text": "te ei gen",
+    "classification": "Regional"
+  },
+  {
+    "code": "lkt",
+    "lang": "Lakota",
+    "script": "Latin",
+    "text": "thečhíȟila",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "lo",
+    "lang": "Lao",
+    "script": "Lao",
+    "text": "ຂ້ອຍຮັກເຈົ້າ",
+    "classification": "Living"
+  },
+  {
+    "code": "lv",
+    "lang": "Latvian",
+    "script": "Latin",
+    "text": "es mīlu tevi",
+    "classification": "Living"
+  },
+  {
+    "code": "lzz",
+    "lang": "Laz",
+    "script": "Latin",
+    "text": "Ma si miq'orku.",
+    "classification": "Living"
+  },
+  {
+    "code": "lez",
+    "lang": "Lezgi",
+    "script": "Cyrillic",
+    "text": "заз вун кӏанзава",
+    "classification": "Living"
+  },
+  {
+    "code": "lij",
+    "lang": "Ligurian",
+    "script": "Latin",
+    "text": "te vœyu ben",
+    "classification": "Regional"
+  },
+  {
+    "code": "lim",
+    "lang": "Limburgish",
+    "script": "Latin",
+    "text": "Ich hald van dich.",
+    "classification": "Living"
+  },
+  {
+    "code": "ln",
+    "lang": "Lingala",
+    "script": "Latin",
+    "text": "nalingí yɔ̌",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "lfn",
+    "lang": "Lingua Franca Nova",
+    "script": "Latin",
+    "text": "Me ama tu.",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "lt",
+    "lang": "Lithuanian",
+    "script": "Latin",
+    "text": "aš tave myliu",
+    "classification": "Living"
+  },
+  {
+    "code": "lmo",
+    "lang": "Lombard",
+    "script": "Latin",
+    "text": "tə vöri bén",
+    "classification": "Regional"
+  },
+  {
+    "code": "lou",
+    "lang": "Louisiana Creole",
+    "script": "Latin",
+    "text": "mo laime toi",
+    "classification": "Living"
+  },
+  {
+    "code": "nds",
+    "lang": "Low German",
+    "script": "Latin",
+    "text": "ick heb di leev",
+    "classification": "Regional"
+  },
+  {
+    "code": "dsb",
+    "lang": "Lower Sorbian",
+    "script": "Latin",
+    "text": "Ja śi lubujom.",
+    "classification": "Living"
+  },
+  {
+    "code": "taa",
+    "lang": "Lower Tanana",
+    "script": "Latin",
+    "text": "nek'a dest'a",
+    "classification": "Living"
+  },
+  {
+    "code": "lua",
+    "lang": "Luba-Kasai",
+    "script": "Latin",
+    "text": "ndi musua wewe",
+    "classification": "Living"
+  },
+  {
+    "code": "lg",
+    "lang": "Luganda",
+    "script": "Latin",
+    "text": "nkuyagala",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "luo",
+    "lang": "Luo",
+    "script": "Latin",
+    "text": "aheri",
+    "classification": "Living"
+  },
+  {
+    "code": "lut",
+    "lang": "Lushootseed",
+    "script": "Latin",
+    "text": "ʔəsx̌aƛ̕tubicid čəd",
+    "classification": "Living"
+  },
+  {
+    "code": "lb",
+    "lang": "Luxembourgish",
+    "script": "Latin",
+    "text": "Ech hunn dech gär",
+    "classification": "Regional"
+  },
+  {
+    "code": "mk",
+    "lang": "Macedonian",
+    "script": "Cyrillic",
+    "text": "те сакам",
+    "classification": "Living"
+  },
+  {
+    "code": "mai",
+    "lang": "Maithili",
+    "script": "Devanagari",
+    "text": "हम तोहरा सँ प्रेम करै छि",
+    "classification": "Regional"
+  },
+  {
+    "code": "mg",
+    "lang": "Malagasy",
+    "script": "Latin",
+    "text": "tiako ianao",
+    "classification": "Living"
+  },
+  {
+    "code": "ms",
+    "lang": "Malay",
+    "script": "Latin",
+    "text": "saya cintakan mu",
+    "classification": "Living"
+  },
+  {
+    "code": "ml",
+    "lang": "Malayalam",
+    "script": "Malayalam",
+    "text": "ഞാൻ നിന്നെ പ്രേമിക്കുന്നു",
+    "classification": "Living"
+  },
+  {
+    "code": "mt",
+    "lang": "Maltese",
+    "script": "Latin",
+    "text": "nħobbok",
+    "classification": "Living"
+  },
+  {
+    "code": "btm",
+    "lang": "Mandailing Batak",
+    "script": "Latin",
+    "text": "holong do rohangku tu ho",
+    "classification": "Regional"
+  },
+  {
+    "code": "mhq",
+    "lang": "Mandan",
+    "script": "Latin",
+    "text": "minikíkiirasxte'sh",
+    "classification": "Living"
+  },
+  {
+    "code": "gv",
+    "lang": "Manx",
+    "script": "Latin",
+    "text": "ta graih aym ort",
+    "classification": "Revived / Endangered"
+  },
+  {
+    "code": "swb",
+    "lang": "Maore Comorian",
+    "script": "Latin",
+    "text": "n'game handzo",
+    "classification": "Living"
+  },
+  {
+    "code": "mri",
+    "lang": "Maori",
+    "script": "Latin",
+    "text": "Kei te aroha au ki a koe.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "mr",
+    "lang": "Marathi",
+    "script": "Devanagari",
+    "text": "माझं तुझ्यावर प्रेम आहे",
+    "classification": "Living"
+  },
+  {
+    "code": "mh",
+    "lang": "Marshallese",
+    "script": "Latin",
+    "text": "yokwe Yuk",
+    "classification": "Living"
+  },
+  {
+    "code": "mhr",
+    "lang": "Meadow Mari",
+    "script": "Cyrillic",
+    "text": "Мый тыйым йӧратем!",
+    "classification": "Regional"
+  },
+  {
+    "code": "mni",
+    "lang": "Meitei",
+    "script": "Latin",
+    "text": "Eina ngangbu nungsi.",
+    "classification": "Living"
+  },
+  {
+    "code": "mic",
+    "lang": "Mi'kmaq",
+    "script": "Latin",
+    "text": "Kesalul.",
+    "classification": "Living"
+  },
+  {
+    "code": "xmf",
+    "lang": "Mingrelian",
+    "script": "Georgian",
+    "text": "მა სი მიჸორქ.",
+    "classification": "Living"
+  },
+  {
+    "code": "moh",
+    "lang": "moh",
+    "script": "Latin",
+    "text": "konnorónhkwa",
+    "classification": "Living"
+  },
+  {
+    "code": "moh",
+    "lang": "Mohawk",
+    "script": "Latin",
+    "text": "konoronhkwa",
+    "classification": "Living"
+  },
+  {
+    "code": "mdf",
+    "lang": "Moksha",
+    "script": "Cyrillic",
+    "text": "келькте",
+    "classification": "Living"
+  },
+  {
+    "code": "mon",
+    "lang": "Mongolian",
+    "script": "Cyrillic",
+    "text": "Би чамд хайртай.",
+    "classification": "Living"
+  },
+  {
+    "code": "mos",
+    "lang": "Moore",
+    "script": "Latin",
+    "text": "mam nonga fo",
+    "classification": "Living"
+  },
+  {
+    "code": "ary",
+    "lang": "Moroccan Arabic",
+    "script": "Arabic",
+    "text": "كنبغيك",
+    "classification": "Living"
+  },
+  {
+    "code": "mus",
+    "lang": "Muskogee (Creek)",
+    "script": "Latin",
+    "text": "Ecenokēciyēt os.",
+    "classification": "Living"
+  },
+  {
+    "code": "mi",
+    "lang": "Māori",
+    "script": "Latin",
+    "text": "kei te aroha au i a koe",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "jbn",
+    "lang": "Nafusi",
+    "script": "Latin",
+    "text": "xseɣ-ak",
+    "classification": "Living"
+  },
+  {
+    "code": "nst",
+    "lang": "Naga (Tangshang)",
+    "script": "Latin",
+    "text": "Ngiz räq ümznäq mäx lungvii täkängx.",
+    "classification": "Living"
+  },
+  {
+    "code": "nah",
+    "lang": "Nahuatl",
+    "script": "Latin",
+    "text": "tlazohtla",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "nau",
+    "lang": "Nauruan",
+    "script": "Latin",
+    "text": "Nga ebonu!",
+    "classification": "Living"
+  },
+  {
+    "code": "nv",
+    "lang": "Navajo",
+    "script": "Latin",
+    "text": "ayóóʼánííníshʼní",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "nap",
+    "lang": "Neapolitan",
+    "script": "Latin",
+    "text": "ti amo",
+    "classification": "Regional"
+  },
+  {
+    "code": "ne",
+    "lang": "Nepali",
+    "script": "Devanagari",
+    "text": "म तिमीलाई माया गर्छु।",
+    "classification": "Living"
+  },
+  {
+    "code": "zdj",
+    "lang": "Ngazidja Comorian",
+    "script": "Latin",
+    "text": "ngamhwandzo",
+    "classification": "Living"
+  },
+  {
+    "code": "ngt",
+    "lang": "Ngeq",
+    "script": "Latin",
+    "text": "/kaw ʔɛɛʔ maj/",
+    "classification": "Living"
+  },
+  {
+    "code": "yrl",
+    "lang": "Nheengatu",
+    "script": "Latin",
+    "text": "asaisú indé",
+    "classification": "Living"
+  },
+  {
+    "code": "fuv",
+    "lang": "Nigerian Fulfulde",
+    "script": "Latin",
+    "text": "Mi yidima.",
+    "classification": "Living"
+  },
+  {
+    "code": "normand",
+    "lang": "Norman",
+    "script": "Latin",
+    "text": "je t’aime",
+    "classification": "Regional"
+  },
+  {
+    "code": "frr",
+    "lang": "North Frisian",
+    "script": "Latin",
+    "text": "Ik haa di lef.",
+    "classification": "Regional"
+  },
+  {
+    "code": "apc",
+    "lang": "North Levantine Arabic",
+    "script": "Arabic",
+    "text": "بحبك",
+    "classification": "Living"
+  },
+  {
+    "code": "hdn",
+    "lang": "Northern Haida",
+    "script": "Latin",
+    "text": "Dáng díi Ḵuyáadang.",
+    "classification": "Living"
+  },
+  {
+    "code": "kmr",
+    "lang": "Northern Kurdish",
+    "script": "Latin",
+    "text": "te dievînim",
+    "classification": "Regional"
+  },
+  {
+    "code": "kmr",
+    "lang": "Northern Kurdish (Kurmancî)",
+    "script": "Latin",
+    "text": "Ez ji te hez dikim.",
+    "classification": "Regional"
+  },
+  {
+    "code": "mns-nor",
+    "lang": "Northern Mansi",
+    "script": "Cyrillic",
+    "text": "ам наӈын э̄руптылум",
+    "classification": "Living"
+  },
+  {
+    "code": "nd",
+    "lang": "Northern Ndebele",
+    "script": "Latin",
+    "text": "niyakutanda",
+    "classification": "Living"
+  },
+  {
+    "code": "se",
+    "lang": "Northern Sami",
+    "script": "Latin",
+    "text": "mun ráhkistan du",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "nb",
+    "lang": "Norwegian Bokmål",
+    "script": "Latin",
+    "text": "jeg elsker deg",
+    "classification": "Living"
+  },
+  {
+    "code": "nn",
+    "lang": "Norwegian Nynorsk",
+    "script": "Latin",
+    "text": "eg elskar deg",
+    "classification": "Living"
+  },
+  {
+    "code": "nov",
+    "lang": "Novial",
+    "script": "Latin",
+    "text": "me ama vu",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "ngh",
+    "lang": "Nǀuu",
+    "script": "Latin",
+    "text": "na ǁʻâa a",
+    "classification": "Living"
+  },
+  {
+    "code": "oc",
+    "lang": "Occitan",
+    "script": "Latin",
+    "text": "t'aimi",
+    "classification": "Regional"
+  },
+  {
+    "code": "or",
+    "lang": "Odia",
+    "script": "Odia",
+    "text": "ମୁଁ ତୁମକୁ ଭଲପାଏ",
+    "classification": "Living"
+  },
+  {
+    "code": "oj",
+    "lang": "Ojibwe",
+    "script": "Latin",
+    "text": "gizaagi'in",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ciw",
+    "lang": "Ojibwe (Chippewa)",
+    "script": "Latin",
+    "text": "giminwenimin",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "fro",
+    "lang": "Old French",
+    "script": "Latin",
+    "text": "je t'aim",
+    "classification": "Historical"
+  },
+  {
+    "code": "goh",
+    "lang": "Old High German",
+    "script": "Latin",
+    "text": "ih liubu dih",
+    "classification": "Historical"
+  },
+  {
+    "code": "prg",
+    "lang": "Old Prussian",
+    "script": "Latin",
+    "text": "As mīli tin!",
+    "classification": "Extinct"
+  },
+  {
+    "code": "tpw",
+    "lang": "Old Tupi",
+    "script": "Latin",
+    "text": "oroaûsub",
+    "classification": "Extinct"
+  },
+  {
+    "code": "one",
+    "lang": "Oneida",
+    "script": "Latin",
+    "text": "kunolúkhwaʼ",
+    "classification": "Living"
+  },
+  {
+    "code": "om",
+    "lang": "Oromo",
+    "script": "Latin",
+    "text": "Sinjaldha",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "oss",
+    "lang": "Ossetian",
+    "script": "Cyrillic",
+    "text": "Уарзын дæ!",
+    "classification": "Regional"
+  },
+  {
+    "code": "os",
+    "lang": "Ossetic",
+    "script": "Cyrillic",
+    "text": "ӕз дӕ уарзын",
+    "classification": "Living"
+  },
+  {
+    "code": "ota",
+    "lang": "Ottoman Turkish",
+    "script": "Arabic",
+    "text": "سنی سویورم.",
+    "classification": "Historical"
+  },
+  {
+    "code": "pam",
+    "lang": "Pampanga",
+    "script": "Latin",
+    "text": "kaluguran daka",
+    "classification": "Living"
+  },
+  {
+    "code": "pag",
+    "lang": "Pangasinan",
+    "script": "Latin",
+    "text": "inaro taka",
+    "classification": "Living"
+  },
+  {
+    "code": "pap",
+    "lang": "Papiamento",
+    "script": "Latin",
+    "text": "Mi ta stima bo!",
+    "classification": "Living"
+  },
+  {
+    "code": "pap",
+    "lang": "Papiamentu",
+    "script": "Latin",
+    "text": "mi stima bo",
+    "classification": "Living"
+  },
+  {
+    "code": "gug",
+    "lang": "Paraguayan Guarani",
+    "script": "Latin",
+    "text": "rohayhu",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "ps",
+    "lang": "Pashto",
+    "script": "Arabic",
+    "text": "تا سره مينه کوم",
+    "classification": "Living"
+  },
+  {
+    "code": "bnt-phu",
+    "lang": "Phuthi",
+    "script": "Latin",
+    "text": "Giyakutshadza",
+    "classification": "Living"
+  },
+  {
+    "code": "pcd",
+    "lang": "Picard",
+    "script": "Latin",
+    "text": "J't'aquiers.",
+    "classification": "Living"
+  },
+  {
+    "code": "ppl",
+    "lang": "Pipil",
+    "script": "Latin",
+    "text": "nimetztasujta",
+    "classification": "Living"
+  },
+  {
+    "code": "pa",
+    "lang": "Punjabi",
+    "script": "Gurmukhi",
+    "text": "ਮੈਂ ਤੈਨੂੰ ਪਿਆਰ ਕਰਦਾ ਹਾਂ",
+    "classification": "Living"
+  },
+  {
+    "code": "tsz",
+    "lang": "Purépecha",
+    "script": "Latin",
+    "text": "uémbekua",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "kek",
+    "lang": "Q'eqchi",
+    "script": "Latin",
+    "text": "nactinra",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "qu",
+    "lang": "Quechua",
+    "script": "Latin",
+    "text": "qanta munani",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "rap",
+    "lang": "Rapa Nui",
+    "script": "Latin",
+    "text": "Hanga rahi au kia koe.",
+    "classification": "Living"
+  },
+  {
+    "code": "rcf",
+    "lang": "rcf",
+    "script": "Latin",
+    "text": "mi aime a ou",
+    "classification": "Living"
+  },
+  {
+    "code": "rif",
+    "lang": "Riffian",
+    "script": "Latin",
+    "text": "ttexseɣ-cekk",
+    "classification": "Living"
+  },
+  {
+    "code": "rmq",
+    "lang": "rmq",
+    "script": "Latin",
+    "text": "te camelo",
+    "classification": "Living"
+  },
+  {
+    "code": "rom",
+    "lang": "rom",
+    "script": "Latin",
+    "text": "kamao tut",
+    "classification": "Living"
+  },
+  {
+    "code": "rom",
+    "lang": "Romani",
+    "script": "Latin",
+    "text": "kamav tut",
+    "classification": "Regional"
+  },
+  {
+    "code": "ro",
+    "lang": "Romanian",
+    "script": "Latin",
+    "text": "te iubesc",
+    "classification": "Regional"
+  },
+  {
+    "code": "rm",
+    "lang": "Romansh",
+    "script": "Latin",
+    "text": "jau hai tai gument",
+    "classification": "Regional"
+  },
+  {
+    "code": "cgg",
+    "lang": "Rukiga",
+    "script": "Latin",
+    "text": "Ninkukunda iwe",
+    "classification": "Living"
+  },
+  {
+    "code": "rcf",
+    "lang": "Réunion Creole French",
+    "script": "Latin",
+    "text": "mi aime a ou",
+    "classification": "Living"
+  },
+  {
+    "code": "smo",
+    "lang": "Samoan",
+    "script": "Latin",
+    "text": "Ou te alofa ia te oe.",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "sag",
+    "lang": "Sango",
+    "script": "Latin",
+    "text": "Mbi ye mo!",
+    "classification": "Living"
+  },
+  {
+    "code": "sat",
+    "lang": "Santali",
+    "script": "Ol Chiki",
+    "text": "ᱤᱧ ᱫᱚ ᱟᱢᱤᱧ ᱫᱩᱞᱟᱹᱲᱟᱢ ᱠᱟᱱᱟ ᱾",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "stq",
+    "lang": "Saterland Frisian",
+    "script": "Latin",
+    "text": "Iek hääb die ljoo.",
+    "classification": "Regional"
+  },
+  {
+    "code": "sco",
+    "lang": "Scots",
+    "script": "Latin",
+    "text": "A luive ye",
+    "classification": "Regional"
+  },
+  {
+    "code": "gd",
+    "lang": "Scots Gaelic",
+    "script": "Latin",
+    "text": "tha gràdh agam dhut",
+    "classification": "Regional"
+  },
+  {
+    "code": "srp",
+    "lang": "Serbian",
+    "script": "Cyrillic",
+    "text": "Волим те.",
+    "classification": "Living"
+  },
+  {
+    "code": "sh",
+    "lang": "Serbo-Croatian",
+    "script": "Cyrillic",
+    "text": "во̏лӣм те",
+    "classification": "Living"
+  },
+  {
+    "code": "pa",
+    "lang": "Shahmukhi",
+    "script": "Arabic",
+    "text": "میں تُہانوں پیار کردا ہاں",
+    "classification": "Living"
+  },
+  {
+    "code": "shy",
+    "lang": "Shawiya",
+    "script": "Latin",
+    "text": "cehleɣ-cekk",
+    "classification": "Living"
+  },
+  {
+    "code": "sn",
+    "lang": "Shona",
+    "script": "Latin",
+    "text": "Ndinokuda",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "cjs",
+    "lang": "Shor",
+    "script": "Cyrillic",
+    "text": "мен саға кӧленчам",
+    "classification": "Living"
+  },
+  {
+    "code": "szl",
+    "lang": "Silesian",
+    "script": "Latin",
+    "text": "Przajã Ci.",
+    "classification": "Living"
+  },
+  {
+    "code": "bts",
+    "lang": "Simalungun Batak",
+    "script": "Latin",
+    "text": "holong do uhurhu bamu",
+    "classification": "Regional"
+  },
+  {
+    "code": "sd",
+    "lang": "Sindhi",
+    "script": "Latin",
+    "text": "tr=man tokhe prem karyan to",
+    "classification": "Living"
+  },
+  {
+    "code": "si",
+    "lang": "Sinhala",
+    "script": "Sinhala",
+    "text": "මම ඔයාට ආදරෙයි",
+    "classification": "Living"
+  },
+  {
+    "code": "fa",
+    "lang": "Sistani Persian",
+    "script": "Arabic",
+    "text": "دل می‌باله ترا",
+    "classification": "Living"
+  },
+  {
+    "code": "sms",
+    "lang": "Skolt Sami",
+    "script": "Latin",
+    "text": "mon rääʹǩǩstam tuu",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "sk",
+    "lang": "Slovak",
+    "script": "Latin",
+    "text": "ľúbim ťa",
+    "classification": "Living"
+  },
+  {
+    "code": "sl",
+    "lang": "Slovene",
+    "script": "Latin",
+    "text": "ljubim te",
+    "classification": "Living"
+  },
+  {
+    "code": "slv",
+    "lang": "Slovenian",
+    "script": "Latin",
+    "text": "Rada te imam.",
+    "classification": "Living"
+  },
+  {
+    "code": "so",
+    "lang": "Somali",
+    "script": "Latin",
+    "text": "Waan ku jeclahay",
+    "classification": "Living"
+  },
+  {
+    "code": "st",
+    "lang": "Sotho",
+    "script": "Latin",
+    "text": "ke a go rata",
+    "classification": "Living"
+  },
+  {
+    "code": "az",
+    "lang": "South Azerbaijani",
+    "script": "Arabic",
+    "text": "من سنی سئویرم",
+    "classification": "Living"
+  },
+  {
+    "code": "alt",
+    "lang": "Southern Altai",
+    "script": "Cyrillic",
+    "text": "мен сени сӱӱп јадым",
+    "classification": "Living"
+  },
+  {
+    "code": "bzc",
+    "lang": "Southern Betsimisaraka Malagasy",
+    "script": "Latin",
+    "text": "tiako iha",
+    "classification": "Living"
+  },
+  {
+    "code": "sdh",
+    "lang": "Southern Kurdish",
+    "script": "Arabic",
+    "text": "دووسد دێرم.",
+    "classification": "Regional"
+  },
+  {
+    "code": "nr",
+    "lang": "Southern Ndebele",
+    "script": "Latin",
+    "text": "Niyakutanda",
+    "classification": "Living"
+  },
+  {
+    "code": "laa",
+    "lang": "Southern Subanen",
+    "script": "Latin",
+    "text": "Dlelamen hu yaa.",
+    "classification": "Living"
+  },
+  {
+    "code": "srn",
+    "lang": "Sranan Tongo",
+    "script": "Latin",
+    "text": "mi lobi yu",
+    "classification": "Living"
+  },
+  {
+    "code": "zgh",
+    "lang": "Standard Moroccan Tamazight",
+    "script": "Tifinagh",
+    "text": "ⵃⵎⵍⵖ ⴽ.",
+    "classification": "Living"
+  },
+  {
+    "code": "sux",
+    "lang": "Sumerian",
+    "script": "Latin",
+    "text": "𒆠 𒈬𒊏𒉘𒂗",
+    "classification": "Ancient"
+  },
+  {
+    "code": "su",
+    "lang": "Sundanese",
+    "script": "Latin",
+    "text": "Abdi bogoh ka anjeun",
+    "classification": "Regional"
+  },
+  {
+    "code": "swg",
+    "lang": "Swabian",
+    "script": "Latin",
+    "text": "I mog di.",
+    "classification": "Living"
+  },
+  {
+    "code": "ssw",
+    "lang": "Swazi",
+    "script": "Latin",
+    "text": "Ngiyakutsandza!",
+    "classification": "Living"
+  },
+  {
+    "code": "sv",
+    "lang": "Swedish",
+    "script": "Latin",
+    "text": "jag älskar dig",
+    "classification": "Living"
+  },
+  {
+    "code": "gsw",
+    "lang": "Swiss German",
+    "script": "Latin",
+    "text": "Ich liib dich.",
+    "classification": "Living"
+  },
+  {
+    "code": "syl",
+    "lang": "Sylheti",
+    "script": "Latin",
+    "text": "ꠝꠥꠁ ꠔꠥꠝꠣꠞꠦ ꠜꠣꠟꠣ ꠙꠣꠁ",
+    "classification": "Living"
+  },
+  {
+    "code": "tab",
+    "lang": "Tabasaran",
+    "script": "Cyrillic",
+    "text": "узуз уву ккунжазуз",
+    "classification": "Living"
+  },
+  {
+    "code": "shy",
+    "lang": "Tachawit",
+    "script": "Latin",
+    "text": "Ttexseɣ-cem.",
+    "classification": "Living"
+  },
+  {
+    "code": "shi",
+    "lang": "Tachelhit",
+    "script": "Latin",
+    "text": "ar k-ttiriɣ",
+    "classification": "Living"
+  },
+  {
+    "code": "mvv",
+    "lang": "Tagal Murut",
+    "script": "Latin",
+    "text": "Asiha au riun.",
+    "classification": "Living"
+  },
+  {
+    "code": "tl",
+    "lang": "Tagalog",
+    "script": "Latin",
+    "text": "mahal kita",
+    "classification": "Living"
+  },
+  {
+    "code": "thv",
+    "lang": "Tahaggart Tamahaq",
+    "script": "Latin",
+    "text": "Riɣ-kem.",
+    "classification": "Living"
+  },
+  {
+    "code": "ty",
+    "lang": "Tahitian",
+    "script": "Latin",
+    "text": "ua here vau ia oe",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "tg",
+    "lang": "Tajik",
+    "script": "Cyrillic",
+    "text": "ман туро дӯст медорам",
+    "classification": "Living"
+  },
+  {
+    "code": "tzl",
+    "lang": "Talossan",
+    "script": "Latin",
+    "text": "T'améu.",
+    "classification": "Living"
+  },
+  {
+    "code": "taq",
+    "lang": "Tamasheq",
+    "script": "Latin",
+    "text": "riqq-ik",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "rif",
+    "lang": "Tarifit",
+    "script": "Latin",
+    "text": "Xseɣ cem!",
+    "classification": "Living"
+  },
+  {
+    "code": "shi",
+    "lang": "Tashelhit",
+    "script": "Latin",
+    "text": "Ar k ttiriɣ!",
+    "classification": "Living"
+  },
+  {
+    "code": "tt",
+    "lang": "Tatar",
+    "script": "Cyrillic",
+    "text": "мин сине яратам",
+    "classification": "Regional"
+  },
+  {
+    "code": "ttq",
+    "lang": "Tawallammat Tamajaq",
+    "script": "Latin",
+    "text": "Nǝkk reɣ-kǝy.",
+    "classification": "Living"
+  },
+  {
+    "code": "tmw",
+    "lang": "Temuan",
+    "script": "Latin",
+    "text": "Akuk sayang ong!",
+    "classification": "Living"
+  },
+  {
+    "code": "th",
+    "lang": "Thai",
+    "script": "Thai",
+    "text": "ผมรักคุณ",
+    "classification": "Living"
+  },
+  {
+    "code": "thv",
+    "lang": "thv",
+    "script": "Latin",
+    "text": "ari-qak",
+    "classification": "Living"
+  },
+  {
+    "code": "bo",
+    "lang": "Tibetan",
+    "script": "Tibetan",
+    "text": "ང་ཁྱེད་རང་ལ་དགའ་པོ་ཡོད",
+    "classification": "Regional"
+  },
+  {
+    "code": "tig",
+    "lang": "Tigre",
+    "script": "Ethiopic",
+    "text": "አነ እፈቴኪ::",
+    "classification": "Living"
+  },
+  {
+    "code": "bbc",
+    "lang": "Toba Batak",
+    "script": "Latin",
+    "text": "holong do rohangku tu ho",
+    "classification": "Regional"
+  },
+  {
+    "code": "tpi",
+    "lang": "Tok Pisin",
+    "script": "Latin",
+    "text": "mi lavim yu",
+    "classification": "Living"
+  },
+  {
+    "code": "tok",
+    "lang": "Toki Pona",
+    "script": "Latin",
+    "text": "mi olin e sina.",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "rmg",
+    "lang": "Traveller Norwegian",
+    "script": "Latin",
+    "text": "miro asjar låsjano an diro",
+    "classification": "Living"
+  },
+  {
+    "code": "tso",
+    "lang": "Tsonga",
+    "script": "Latin",
+    "text": "Ndza ku rhandza!",
+    "classification": "Living"
+  },
+  {
+    "code": "tn",
+    "lang": "Tswana",
+    "script": "Latin",
+    "text": "ke a go rata",
+    "classification": "Living"
+  },
+  {
+    "code": "ttq",
+    "lang": "ttq",
+    "script": "Tifinagh",
+    "text": "ⵔⵢⵆⵆ",
+    "classification": "Living"
+  },
+  {
+    "code": "tum",
+    "lang": "Tumbuka",
+    "script": "Latin",
+    "text": "nkhukutemwa",
+    "classification": "Living"
+  },
+  {
+    "code": "mzb",
+    "lang": "Tumzabt (Mozabite)",
+    "script": "Latin",
+    "text": "xseɣ-ac",
+    "classification": "Living"
+  },
+  {
+    "code": "tpn",
+    "lang": "Tupinambá",
+    "script": "Latin",
+    "text": "Oroaûsub.",
+    "classification": "Living"
+  },
+  {
+    "code": "tui",
+    "lang": "Tupuri",
+    "script": "Latin",
+    "text": "ndi damo",
+    "classification": "Living"
+  },
+  {
+    "code": "tk",
+    "lang": "Turkmen",
+    "script": "Latin",
+    "text": "men seni söýýärin",
+    "classification": "Living"
+  },
+  {
+    "code": "udm",
+    "lang": "Udmurt",
+    "script": "Cyrillic",
+    "text": "мон тонэ яратӥсько",
+    "classification": "Regional"
+  },
+  {
+    "code": "unm",
+    "lang": "Unami",
+    "script": "Latin",
+    "text": "ktaholël",
+    "classification": "Living"
+  },
+  {
+    "code": "hsb",
+    "lang": "Upper Sorbian",
+    "script": "Latin",
+    "text": "Ja će lubuju.",
+    "classification": "Living"
+  },
+  {
+    "code": "uig",
+    "lang": "Uyghur",
+    "script": "Arabic",
+    "text": "سېنى ياخشى كۆرىمەن.",
+    "classification": "Regional"
+  },
+  {
+    "code": "uz",
+    "lang": "Uzbek",
+    "script": "Latin",
+    "text": "men seni sevaman",
+    "classification": "Living"
+  },
+  {
+    "code": "vec",
+    "lang": "Venetan",
+    "script": "Latin",
+    "text": "te amo",
+    "classification": "Living"
+  },
+  {
+    "code": "vec",
+    "lang": "Venetian",
+    "script": "Latin",
+    "text": "te vogio ben",
+    "classification": "Regional"
+  },
+  {
+    "code": "vep",
+    "lang": "Veps",
+    "script": "Latin",
+    "text": "Minä armastan sindai.",
+    "classification": "Living"
+  },
+  {
+    "code": "vo",
+    "lang": "Volapük",
+    "script": "Latin",
+    "text": "Löfob oli",
+    "classification": "Auxiliary"
+  },
+  {
+    "code": "wa",
+    "lang": "Walloon",
+    "script": "Latin",
+    "text": "dji vs voe voltî",
+    "classification": "Regional"
+  },
+  {
+    "code": "war",
+    "lang": "Waray",
+    "script": "Latin",
+    "text": "Nahigugma akó ha imo.",
+    "classification": "Living"
+  },
+  {
+    "code": "cy",
+    "lang": "Welsh",
+    "script": "Latin",
+    "text": "'Rwy'n dy garu di",
+    "classification": "Regional"
+  },
+  {
+    "code": "fy",
+    "lang": "West Frisian",
+    "script": "Latin",
+    "text": "ik hâld fan dy",
+    "classification": "Regional"
+  },
+  {
+    "code": "hyw",
+    "lang": "Western Armenian",
+    "script": "Armenian",
+    "text": "Ես քեզ կը սիրեմ:",
+    "classification": "Living"
+  },
+  {
+    "code": "mlq",
+    "lang": "Western Maninkakan",
+    "script": "Latin",
+    "text": "mbi fê",
+    "classification": "Living"
+  },
+  {
+    "code": "mww",
+    "lang": "White Hmong",
+    "script": "Latin",
+    "text": "kuv hlub koj",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "wo",
+    "lang": "Wolof",
+    "script": "Latin",
+    "text": "nob nala",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "wuu",
+    "lang": "Wu Chinese",
+    "script": "Han (CJK)",
+    "text": "我愛儂",
+    "classification": "Regional"
+  },
+  {
+    "code": "xh",
+    "lang": "Xhosa",
+    "script": "Latin",
+    "text": "ndiyakuthanda",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "sah",
+    "lang": "Yakut",
+    "script": "Cyrillic",
+    "text": "мин эйигин таптыыбын",
+    "classification": "Living"
+  },
+  {
+    "code": "yi",
+    "lang": "Yiddish",
+    "script": "Hebrew",
+    "text": "איך ליבע דיך",
+    "classification": "Regional"
+  },
+  {
+    "code": "yo",
+    "lang": "Yoruba",
+    "script": "Latin",
+    "text": "mo nífẹ̀ẹ́ yín",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "esu",
+    "lang": "Yup'ik",
+    "script": "Latin",
+    "text": "kenkamken",
+    "classification": "Indigenous"
+  },
+  {
+    "code": "zza",
+    "lang": "Zaza",
+    "script": "Latin",
+    "text": "Ez tora heskena.",
+    "classification": "Living"
+  },
+  {
+    "code": "zza",
+    "lang": "Zazaki",
+    "script": "Latin",
+    "text": "ez to sinena",
+    "classification": "Regional"
+  },
+  {
+    "code": "za",
+    "lang": "Zhuang",
+    "script": "Latin",
+    "text": "gou gyaez mwngz",
+    "classification": "Living"
+  },
+  {
+    "code": "zu",
+    "lang": "Zulu",
+    "script": "Latin",
+    "text": "ngiyakuthanda",
+    "classification": "Indigenous"
+  }
+]
